@@ -1,0 +1,6 @@
+{
+  "name": "Vantage Bento Commerce",
+  "description": "High-end Bento Grid E-commerce platform with simulated secure payment gateway, catalog search filters, live reviews, customer support chat assistant, and detailed reporting analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

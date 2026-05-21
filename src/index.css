@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Enable smooth scrolling on all overflow containers */
+div, section, main, aside, article, pre {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbars for chrome/safari/opera while maintaining behavior */
+.scrollbar-thin::-webkit-scrollbar,
+.scrollbar-white::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Hide scrollbars for IE/Edge and Firefox */
+.scrollbar-thin,
+.scrollbar-white,
+.no-scrollbar {
+  -ms-overflow-style: none !important;  /* IE and Edge */
+  scrollbar-width: none !important;  /* Firefox */
+}
